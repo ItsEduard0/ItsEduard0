@@ -8,14 +8,6 @@
   <em>Transforming generative artificial intelligence into scalable, efficient, and low-latency production systems.</em>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/eduardo-a-oliveira-0b8112215" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:EduardoA.Oliveira@outlook.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
 
 <p align="center">
   <img src="https://media.tenor.com/W2o9Z9kO76sAAAAC/who-me-gif.gif" width="100" alt="Who Me GIF" />
@@ -45,10 +37,9 @@ Building and scaling advanced LLM architectures, high-precision RAG pipelines, a
 
 ## 🎓 Education & Specializations
 
-* **Bachelor's Degree in Data Science** — Completed
-* **Bachelor's Degree in Information Technology** (Emphasis in Data Analysis) — Completed
-* **Postgraduate Degree in Software Development and Testing** — In Progress
-* **Postgraduate Degree in Direito Digital e Proteção de Dados** — In Progress
+* **Bachelor's Degree in Data Science** 
+* **Bachelor's Degree in Information Technology** (Emphasis in Data Analysis)
+
 
 ---
 
@@ -60,7 +51,6 @@ Building and scaling advanced LLM architectures, high-precision RAG pipelines, a
 | **RAG Enterprise Engine** | Hybrid retrieval pipeline over multi-format documents with re-ranking and high accuracy. | Python, VectorDB, Qdrant |
 | **Detector de Sites Fraudulentos** | Automated analysis and detection system for phishing pages and web fraud in real time. | Python, Machine Learning, FastAPI |
 | **Gerador de Escala Empresarial** | Optimization algorithm for enterprise-scale workforce scheduling automation and smart management. | Python, Optimization Algorithms, Back-end |
-| **Voz Popular Brasil** | Platform focused on public data analysis, transparency, and civic-social engagement. | Data Science, Python, Visualization |
 
 ---
 
